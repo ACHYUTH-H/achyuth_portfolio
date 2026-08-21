@@ -1,0 +1,52 @@
+:root {
+  --bg: #050505;
+  --fg: #e8e4dc;
+  --fg-62: rgba(232, 228, 220, 0.62);
+  --fg-40: rgba(232, 228, 220, 0.4);
+  --fg-34: rgba(232, 228, 220, 0.34);
+  --fg-22: rgba(232, 228, 220, 0.22);
+  --fg-14: rgba(232, 228, 220, 0.14);
+  --fg-10: rgba(232, 228, 220, 0.1);
+  --font-display: var(--font-archivo), Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  color: var(--fg);
+  font-family: var(--font-display);
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body,
+  body * {
+    cursor: none !important;
+  }
+}

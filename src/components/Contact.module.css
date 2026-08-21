@@ -1,0 +1,80 @@
+.main {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(110px, 16vh, 190px) clamp(20px, 4vw, 64px) clamp(28px, 5vh, 56px);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: clamp(28px, 5vh, 56px);
+  border-bottom: 1px solid rgba(232, 228, 220, 0.1);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.headLead {
+  color: rgba(232, 228, 220, 0.62);
+}
+
+.headSub {
+  color: rgba(232, 228, 220, 0.34);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(24px, 4vh, 44px);
+  padding: clamp(40px, 8vh, 90px) 0;
+}
+
+.title {
+  margin: 0;
+  max-width: 16ch;
+  font-weight: 800;
+  font-size: clamp(40px, 8.5vw, 150px);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+
+.email {
+  font-weight: 600;
+  font-size: clamp(20px, 3vw, 44px);
+  letter-spacing: -0.02em;
+  word-break: break-word;
+}
+
+.email:hover {
+  color: #ffffff;
+}
+
+.phone {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: rgba(232, 228, 220, 0.62);
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding-top: clamp(20px, 4vh, 40px);
+  border-top: 1px solid rgba(232, 228, 220, 0.1);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 220, 0.34);
+}
+
+.metaEnd {
+  justify-self: end;
+}

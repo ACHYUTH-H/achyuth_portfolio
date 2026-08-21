@@ -1,0 +1,51 @@
+.section {
+  padding: clamp(70px, 12vh, 150px) clamp(20px, 4vw, 64px) clamp(30px, 5vh, 60px);
+  border-top: 1px solid rgba(232, 228, 220, 0.1);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 5vh, 56px);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 220, 0.34);
+}
+
+.email {
+  font-weight: 800;
+  font-size: clamp(28px, 6vw, 96px);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  word-break: break-word;
+}
+
+.email:hover {
+  color: #ffffff;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  padding-top: clamp(20px, 4vh, 48px);
+  border-top: 1px solid rgba(232, 228, 220, 0.1);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(232, 228, 220, 0.34);
+}
+
+.phone {
+  color: rgba(232, 228, 220, 0.62);
+}
+
+.metaEnd {
+  justify-self: end;
+}
